@@ -5,33 +5,38 @@
 <p align="center">
   <a href="https://osaid-portfolio.vercel.app">Portfolio</a> &nbsp; / &nbsp;
   <a href="https://www.linkedin.com/in/mdosaid">LinkedIn</a> &nbsp; / &nbsp;
-  <a href="https://github.com/osaid829?tab=repositories">Explore my work</a>
+  <a href="https://github.com/osaid829?tab=repositories">All projects</a>
 </p>
 
-<br />
+<p align="center"><sub>DESIGN × CODE × WORLDBUILDING</sub></p>
 
-### hey, i'm Osaid.
+```text
+                 .  *       .       *
+             .       _________
+                    /  _____  \
+           *       /  /     \  \       .
+                  /  /  ◉    \  \
+             ____/__/_________\__\____
+            /       /         \       \
+           /_______/___________\_______\
+              O S A I D   /   2 0 2 6
+```
 
-I build websites that feel like places, interfaces with a little personality, and tools that make complicated things easier to understand.
+### Hey, I’m Osaid.
 
-My work lives somewhere between **creative development, useful software, and fictional worlds**. Sometimes that's a cinematic 3D experience. Sometimes it's making a database execution plan readable. Either way, I like getting the details right.
+I build digital places, expressive interfaces, and tools that make complicated things easier to understand. My work moves between **creative development, interactive 3D, useful software, and fictional worlds**.
 
-`creative frontend` &nbsp; `interactive 3D` &nbsp; `developer tools`
+### Selected work
 
-<br />
-
-### selected transmissions
-
-| Project | What you'll find |
+| Project | Step inside |
 | :--- | :--- |
-| **[KORA](https://github.com/osaid829/kora-interactive-experience)** | A fictional Himalayan sanctuary, explored through 3D, light, and scroll-driven storytelling. [Enter the experience ↗](https://3d-interactive-website-ashen.vercel.app) |
+| **[MIRROR / ERROR](https://github.com/osaid829/mirror-error)** | An interactive observatory for dimensions and mathematical worlds. Explore eleven gateways, talk with ECHO, and shape equations into living scenes. **React · Three.js · TypeScript** |
+| **[KORA](https://github.com/osaid829/kora-interactive-experience)** | A fictional Himalayan sanctuary told through 3D, light, and scroll-driven storytelling. [Enter the experience ↗](https://3d-interactive-website-ashen.vercel.app) |
+| **[Personal portfolio](https://github.com/osaid829/osaid-portfolio)** | Selected work, interactive 3D studies, and a playable browser arcade. The games are part of the portfolio. |
 | **[Human SQL Reader](https://github.com/osaid829/human-sql-reader)** | PostgreSQL and MySQL execution plans translated into plain-English insights. Evidence first, zero runtime dependencies. |
 | **[Red Rising](https://github.com/osaid829/redrisingsaga-fansite)** | An unofficial fan experience built around lore, cinematic visuals, and a universe I enjoy. [Explore ↗](https://redrisingsaga-fansite.vercel.app) |
-| **[Personal portfolio](https://github.com/osaid829/osaid-portfolio)** | Interactive 3D studies, selected work, and a playable browser arcade. Yes, the games are part of the portfolio. |
 
-<br />
-
-### in the toolkit
+### In the toolkit
 
 **Interfaces** &nbsp; JavaScript · TypeScript · React · Next.js · HTML · CSS · Tailwind
 
@@ -39,16 +44,12 @@ My work lives somewhere between **creative development, useful software, and fic
 
 **Under the hood** &nbsp; Node.js · Python · SQL
 
-<br />
-
-### things i keep coming back to
+### Things I keep coming back to
 
 - Turning a screen into an experience, with typography, motion, and a sense of place.
 - Making technical information useful to the person reading it.
 - Building around worlds and ideas I actually care about.
 
-<br />
-
 ---
 
-<p align="center"><sub>OSAID / PERSONAL LAB &nbsp; · &nbsp; a little atmosphere. a lot of iteration.</sub></p>
+<p align="center"><sub>OSAID / PERSONAL LAB &nbsp; · &nbsp; A LITTLE ATMOSPHERE. A LOT OF ITERATION.</sub></p>
