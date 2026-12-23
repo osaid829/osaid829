@@ -1,15 +1,7 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Osaid — I build worlds you can explore. Interactive 3D, expressive tools, useful software." />
+  <img src="./assets/profile.webp" width="100%"
+       alt="Shifa — Identity in Continuum">
 </p>
-
-<p align="center">
-  <a href="https://osaid-portfolio.vercel.app">PORTFOLIO</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/mdosaid">LINKEDIN</a> &nbsp;·&nbsp;
-  <a href="https://github.com/osaid829?tab=repositories">ALL WORK</a>
-</p>
-
-<p align="center"><code>CREATIVE DEVELOPMENT</code> &nbsp; <code>INTERACTIVE 3D</code> &nbsp; <code>PRODUCT ENGINEERING</code></p>
-
 <br/>
 
 ## I make the internet feel like somewhere.
