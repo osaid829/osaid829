@@ -1,60 +1,37 @@
 <p align="center">
-  <img src="./assets/profile.webp" width="100%"
-       alt="Shifa — Identity in Continuum">
+  <img src="./assets/profile.webp" width="100%" alt="Identity in Continuum">
 </p>
-<br/>
 
-## I make the internet feel like somewhere.
+# frontier ambitions, free-tier infrastructure.
 
-I’m Osaid—a creative developer working across **immersive web experiences, useful developer tools, and fictional worlds**. I care about the feeling of an interface and the thinking underneath it: a good interaction should be memorable, clear, and built to hold up.
+I'm Osaid. Lazy prompter, mostly curious.
 
-```text
-       ┌───────────────┐
-       │   /\     /\   │
-       │  /  \ ◉ /  \  │
-       │ /____\_/____\ │
-       │     /   \     │
-       └────/─────\────┘
-          STEP INSIDE
-```
+I let the agents cook. Somehow I'm still the one awake at 3 AM.
 
-## Selected work
+Currently exploring how far an 8GB MacBook Air, a few free API keys and an unhealthy amount of curiosity can take me.
 
-### 01 — [MIRROR / ERROR](https://github.com/osaid829/mirror-error)
-**An observatory for dimensions and mathematical worlds.**
+## things I've been working on
 
-Eleven gateways, real-time Three.js scenes, ECHO voice interaction, and MANIFEST: a tool for turning mathematical ideas into explorable geometry.
+### [Shifa](https://github.com/osaid829/Shifa-Research)
 
-`React` `TypeScript` `Three.js` `Gemini`
+An experiment in intelligence that doesn't start and end with an LLM. Persistent identity, cognitive continuity, experience-based learning and hybrid intelligence. Some of it works. The interesting part is making the rest work.
 
-### 02 — [KORA](https://github.com/osaid829/kora-interactive-experience)
-**A Himalayan sanctuary, built as a place to wander.**
+### [Mirror / Error](https://github.com/osaid829/mirror-error)
 
-A fictional world told through cinematic 3D, atmosphere, and scroll-driven storytelling. [Visit the experience ↗](https://3d-interactive-website-ashen.vercel.app)
+Mathematics, but somewhere you can actually go. Eleven gateways, interactive 3D worlds and explorable geometry.
 
-`Three.js` `WebGL` `Motion` `Storytelling`
+### [System Atlas](https://github.com/osaid829/System-Atlas)
 
-### 03 — [Human SQL Reader](https://github.com/osaid829/human-sql-reader)
-**Make a query plan make sense.**
+A 2D/3D observatory for codebases. Maps files, symbols and dependencies directly in the browser. For when the folder tree stops making sense.
 
-Turns PostgreSQL and MySQL execution plans into evidence-backed explanations in plain English, with zero runtime dependencies.
+### [TraceLab](https://github.com/osaid829/Trace-Lab)
 
-`TypeScript` `PostgreSQL` `MySQL` `Developer tools`
-
-### More experiments
-[**Portfolio**](https://github.com/osaid829/osaid-portfolio) — selected work, interactive 3D studies, and a playable browser arcade.  
-[**Red Rising**](https://github.com/osaid829/redrisingsaga-fansite) — an unofficial fan experience built around lore and a universe I enjoy. [Explore ↗](https://redrisingsaga-fansite.vercel.app)
-
-## My materials
-
-**Build** &nbsp; JavaScript · TypeScript · React · Next.js · Node.js · Python · SQL  
-**Shape** &nbsp; Three.js · React Three Fiber · WebGL · GSAP · CSS  
-**Care about** &nbsp; Visual systems · accessible interaction · clear technical writing
-
-## Elsewhere
-
-[Portfolio](https://osaid-portfolio.vercel.app) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/mdosaid) &nbsp;·&nbsp; [GitHub repositories](https://github.com/osaid829?tab=repositories)
+A local-first HTTP debugging workbench. Real requests, replayable history, SQLite persistence and no mandatory cloud account. Not everything needs an AI agent.
 
 ---
 
-<p align="center"><sub>BUILT WITH CURIOSITY · OSAID / PERSONAL LAB</sub></p>
+**Current setup:** M2 / 8GB / whatever inference is free this week.
+
+**Current occupation:** turning small ideas into architecture documents.
+
+[website](https://osaid-portfolio.vercel.app) · [other experiments](https://github.com/osaid829?tab=repositories) · [LinkedIn, unfortunately](https://www.linkedin.com/in/mdosaid)
